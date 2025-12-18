@@ -1,0 +1,3 @@
+# 프로젝트 제외 경로
+/__MACOSX/nbcam-plus/.gradle/
+/__MACOSX/nbcam-plus/build/
